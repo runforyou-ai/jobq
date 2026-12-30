@@ -62,7 +62,7 @@ jobs:
           go work edit -replace github.com/runforyou-ai/jobq@v0.5.0=.
       - run: go vet ./...
         working-directory: ${{ matrix.module }}
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
           working-directory: ${{ matrix.module }}
